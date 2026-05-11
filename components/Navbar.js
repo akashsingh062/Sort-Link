@@ -39,7 +39,7 @@ const Navbar = () => {
 
       {/* Desktop Buttons */}
       <div className="hidden md:flex items-center gap-4">
-        <Link href="https://github.com/akashsingh062/SortLink" target="_blank" rel="noopener noreferrer">
+        <Link href="https://github.com/akashsingh062/Sort-Link" target="_blank" rel="noopener noreferrer">
           <button className="py-2.5 px-5 rounded-xl bg-white text-slate-700 font-semibold border border-slate-200 hover:bg-slate-50 hover:border-slate-300 hover:text-purple-600 hover:scale-105 transition-all shadow-sm flex items-center gap-2">
             GitHub
           </button>
