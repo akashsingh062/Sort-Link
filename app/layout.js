@@ -13,10 +13,53 @@ const outfit = Outfit({
 });
 
 export const metadata = {
-  title: "Sort-Link",
-  description: "Sort your all links in one place",
+  metadataBase: new URL('https://sortlink.vercel.app'), // Update this to your actual production domain
+  title: {
+    default: "SortLink | The Smartest Free URL Shortener",
+    template: "%s | SortLink"
+  },
+  description: "Shorten, track, and manage your links effortlessly with SortLink. The fastest, most reliable URL shortener for creators, marketers, and businesses.",
+  keywords: ["URL shortener", "link shortener", "custom links", "link tracking", "free url shortener", "manage links", "SortLink"],
+  authors: [{ name: "Akash Singh" }],
+  creator: "Akash Singh",
+  publisher: "SortLink",
+  openGraph: {
+    title: "SortLink | The Smartest Free URL Shortener",
+    description: "Shorten, track, and manage your links effortlessly with SortLink. The fastest, most reliable URL shortener for creators, marketers, and businesses.",
+    url: "https://sortlink.vercel.app", // Update to your domain
+    siteName: "SortLink",
+    images: [
+      {
+        url: "/logo.png", // Using the logo.png present in public
+        width: 1200,
+        height: 630,
+        alt: "SortLink - Free URL Shortener",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "SortLink | The Smartest Free URL Shortener",
+    description: "Shorten, track, and manage your links effortlessly with SortLink.",
+    images: ["/logo.png"], 
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
   icons: {
     icon: "/logo.png",
+    shortcut: "/logo.png",
+    apple: "/logo.png",
   },
 };
 
